@@ -1,5 +1,23 @@
 export const projects = [
   {
+    title: "EARLY-WARNING-FOR-DISEASE-OUTBREAK-DETECTION",
+    status: "Live",
+    img: "/projects/early-warning-for-disease-outbreak.webp",
+    desc: "A thesis project that detects disease outbreaks using machine learning and data analysis. Built with Next.js, Supabase, and Tailwind CSS.",
+    techs: [
+      "Next.js",
+      "Supabase",
+      "TailwindCss",
+      "Python",
+      "JavaScript",
+      "Typescript",
+      "CSS",
+      "PLpgSQL",
+    ],
+    live: "https://early-warning-for-disease-outbreak.vercel.app/",
+    button: "View Live",
+  },
+  {
     title: "Our Diary",
     status: "Live",
     img: "/projects/our-diary.png",
@@ -45,12 +63,12 @@ export const projects = [
     button: "View Projects",
   },
   {
-    title: "Milk Tea and Coffee Shop",
-    status: "Completed",
-    img: "/projects/milk-tea-and-coffee-shop.png",
-    desc: "A business site for a milk tea and coffee shop with menu pages and basic ordering forms. Built with Vite and JavaScript. Data stored in MongoDB.",
-    techs: ["Vite", "JavaScript", "MongoDB", "TailwindCss"],
-    live: "https://github.com/CODEwithJOEE/milk-tea-and-coffee-shop",
+    title: "The Chronicle | Magazine Site",
+    status: "Live",
+    img: "/projects/chronicles-app.webp",
+    desc: "A business site for a Backlink articles. Built with Next JS and Supabase. Data stored in Supabase.",
+    techs: ["Next.js", "Supabase", "TailwindCss"],
+    live: "https://magazinesite.vercel.app/",
     button: "View Projects",
   },
   {
