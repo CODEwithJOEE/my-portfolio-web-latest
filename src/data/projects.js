@@ -1,5 +1,23 @@
 export const projects = [
   {
+    title: "EARLY-WARNING-FOR-DISEASE-OUTBREAK-DETECTION",
+    status: "Live",
+    img: "/projects/early-warning-for-disease-outbreak.webp",
+    desc: "A thesis project that detects disease outbreaks using machine learning and data analysis. Built with Next.js, Supabase, and Tailwind CSS.",
+    techs: [
+      "Next.js",
+      "Supabase",
+      "TailwindCss",
+      "Python",
+      "JavaScript",
+      "Typescript",
+      "CSS",
+      "PLpgSQL",
+    ],
+    live: "https://early-warning-for-disease-outbreak.vercel.app/",
+    button: "View Live",
+  },
+  {
     title: "Our Diary",
     status: "Live",
     img: "/projects/our-diary.png",

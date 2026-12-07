@@ -16,7 +16,7 @@ import PaginationNav from "../components/PaginationNav";
 
 export default function Projects() {
   const [page, setPage] = useState(1);
-  const pageSize = 2;
+  const pageSize = 3;
 
   const totals = useMemo(() => {
     const total = projects.length;
@@ -52,7 +52,7 @@ export default function Projects() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -8 }}
           transition={{ duration: 0.22, ease: "easeOut" }}
-          className="mt-4 grid gap-6 sm:grid-cols-2"
+          className="mt-4 grid gap-6 sm:grid-cols-3"
         >
           {pageItems.map((p) => (
             <ProjectCard key={p.title} {...p} />

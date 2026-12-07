@@ -10,7 +10,6 @@ import {
 } from "react-icons/fa";
 
 import {
-  SiKotlin,
   SiMysql,
   SiSqlite,
   SiCanva,
@@ -20,6 +19,8 @@ import {
   SiVercel,
   SiNextdotjs,
   SiSupabase,
+  SiPython,
+  SiTypescript,
 } from "react-icons/si";
 
 export const skillsGroups = [
@@ -28,9 +29,10 @@ export const skillsGroups = [
     skills: [
       { name: "PHP", icon: FaPhp, color: "#8892be" },
       { name: "JavaScript", icon: FaJs, color: "#F7DF1E" },
-      { name: "Kotlin", icon: SiKotlin, color: "#7F52FF" },
       { name: "HTML", icon: FaHtml5, color: "#E34F26" },
       { name: "CSS", icon: FaCss3Alt, color: "#1572B6" },
+      { name: "Python", icon: SiPython, color: "#FFD43B" },
+      { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
     ],
   },
   {

@@ -6,8 +6,8 @@ export default function Education() {
     <div className="space-y-6">
       <h2 className="text-2xl md:text-3xl font-bold">Education</h2>
 
-      {/* grid layout for 2 per row */}
-      <div className="grid gap-4 sm:grid-cols-2">
+      {/* grid layout for 3 per row */}
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {schools.map((s) => (
           <EduCard key={s.name} {...s} />
         ))}
