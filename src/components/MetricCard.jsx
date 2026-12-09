@@ -8,12 +8,10 @@ export default function MetricCard({ kpi, label }) {
   const suffix = String(kpi).replace(/[0-9]/g, "");
   const [count, setCount] = useState(0);
   const timerRef = useRef(null);
-  const loopRef = useRef(null);
 
   useEffect(() => {
     if (!inView) {
       clearInterval(timerRef.current);
-      clearInterval(loopRef.current);
       return;
     }
 
@@ -37,11 +35,9 @@ export default function MetricCard({ kpi, label }) {
     };
 
     run();
-    loopRef.current = setInterval(run, 8000);
 
     return () => {
       clearInterval(timerRef.current);
-      clearInterval(loopRef.current);
     };
   }, [inView, target]);
 

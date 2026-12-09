@@ -9,19 +9,19 @@
 
 // Card style shared across all sections
 export const CARD =
-  "rounded-2xl border border-white/10 bg-slate-900/70 " +
+  "rounded-lg border border-white/10 bg-slate-900/70 " +
   "shadow-none backdrop-blur-sm";
 
 // Section container
 export const SECTION = "space-y-6";
 
 // Section titles & subtitles
-export const SECTION_TITLE = "text-2xl md:text-3xl font-bold";
+export const SECTION_TITLE = "text-2xl md:text-3xl font-bold text-slate-100";
 export const SECTION_SUBTITLE = "mt-2 text-slate-300/90 text-base";
 
 // Base button
 export const BTN_BASE =
-  "inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-medium " +
+  "inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-medium " +
   "transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 " +
   "focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:opacity-50 disabled:cursor-not-allowed";
 
@@ -62,7 +62,7 @@ export const NO_IMAGE =
 // APP SHELL
 // ============================================================================
 export const APP_SHELL =
-  "min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 " +
+  "min-h-screen bg-slate-950 bg-grid " +
   "text-slate-100";
 
 // ============================================================================
@@ -79,12 +79,12 @@ export const HEADER_BRAND_BUTTON =
 export const HEADER_DESKTOP_NAV = "hidden md:flex items-center gap-6 text-sm";
 export const HEADER_DESKTOP_LINK_BASE = "transition hover:opacity-90";
 export const HEADER_DESKTOP_LINK_ACTIVE =
-  "font-semibold underline underline-offset-4";
+  "font-semibold text-sky-400 underline decoration-sky-400 underline-offset-8";
 export const HEADER_DESKTOP_LINK_INACTIVE = "opacity-80";
 
 // Mobile toggle button
 export const HEADER_MOBILE_TOGGLE =
-  "md:hidden inline-flex h-9 w-9 items-center justify-center rounded-xl " +
+  "md:hidden inline-flex h-9 w-9 items-center justify-center rounded-md " +
   "border border-white/10 hover:bg-white/5 transition";
 
 // Mobile collapse wrapper
@@ -94,7 +94,7 @@ export const HEADER_MOBILE_COLLAPSE =
   "motion-reduce:transition-none";
 // Enhanced mobile panel
 export const HEADER_MOBILE_PANEL =
-  "mt-3 rounded-2xl border border-white/10 bg-slate-900/95 " +
+  "mt-3 rounded-lg border border-white/10 bg-slate-900/95 " +
   "shadow-xl ring-1 ring-white/5 overflow-hidden";
 
 // Mobile menu item base
@@ -123,7 +123,7 @@ export const SKILL_PILL = `
 // ACTION PILL (for sidebar social/contact buttons)
 // ============================================================================
 export const ACTION_PILL =
-  "inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm " +
+  "inline-flex items-center gap-2 rounded-md px-3 py-2 text-sm " +
   "transition hover:bg-white/5 focus-visible:outline-none " +
   "focus-visible:ring-2 focus-visible:ring-blue-500/50";
 
@@ -131,23 +131,23 @@ export const ACTION_PILL =
 // CERTIFICATES
 // ============================================================================
 export const CERT_CARD =
-  "rounded-2xl border border-white/10 bg-white/5 shadow-none p-4 text-center " +
+  "rounded-lg border border-white/10 bg-white/5 shadow-none p-4 text-center " +
   "cursor-pointer hover:bg-white/10 transition";
 
 export const CERT_IMG_WRAPPER =
-  "mx-auto max-w-xs rounded-xl overflow-hidden border border-white/10 bg-white/5";
+  "mx-auto max-w-xs rounded-md overflow-hidden border border-white/10 bg-white/5";
 
 export const CERT_MODAL_BACKDROP =
   "fixed inset-0 bg-black/70 backdrop-blur-sm flex items-center justify-center z-50";
 
 export const CERT_MODAL_BODY =
-  "bg-slate-900 p-4 rounded-2xl max-w-3xl w-[90%] text-center shadow-lg";
+  "bg-slate-900 p-4 rounded-lg max-w-3xl w-[90%] text-center shadow-lg";
 
 // ============================================================================
 // CONTACT CHIP
 // ============================================================================
 export const CONTACT_CHIP =
-  "inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-white/10 " +
+  "inline-flex items-center gap-2 px-4 py-2 rounded-md border border-white/10 " +
   "bg-white/5 hover:bg-white/10 transition shadow-none text-sm font-medium " +
   "focus:ring-2 focus:ring-sky-500 focus:ring-offset-2 focus:ring-offset-slate-900";
 
@@ -155,7 +155,7 @@ export const CONTACT_CHIP =
 // EDUCATION
 // ============================================================================
 export const EDU_CARD =
-  "relative rounded-2xl border border-white/10 bg-white/5 shadow-none " +
+  "relative rounded-lg border border-white/10 bg-white/5 shadow-none " +
   "overflow-hidden transition-transform hover:-translate-y-1";
 
 export const EDU_ACCENT_BAR =
@@ -165,7 +165,7 @@ export const EDU_ACCENT_BAR =
 // EXPERIENCE
 // ============================================================================
 export const EXP_CARD =
-  "rounded-2xl border border-white/10 bg-white/5 shadow-none overflow-hidden";
+  "rounded-lg border border-white/10 bg-white/5 shadow-none overflow-hidden";
 
 export const EXP_CARD_HEADER = "flex items-center justify-between px-4 pt-4";
 
@@ -186,7 +186,7 @@ export const LAYOUT_FOOTER =
 // SIDEBAR
 // ============================================================================
 
-export const SIDEBAR_ASIDE = "rounded-2xl bg-transparent";
+export const SIDEBAR_ASIDE = "rounded-lg bg-transparent";
 
 export const SIDEBAR_ACTIONS = "flex items-center gap-2 flex-wrap";
 

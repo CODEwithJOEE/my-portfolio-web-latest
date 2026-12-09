@@ -1,9 +1,7 @@
 import { Mail, Github } from "lucide-react";
 import { profile } from "../data/profile";
 import useTypewriter from "../hooks/useTypewriter";
-import useAge from "../hooks/useAge";
-import { TECH_COLORS, TECH_CURSOR } from "../styles/uiStyles";
-
+import { TECH_COLORS, TECH_CURSOR, BTN_PRIMARY } from "../styles/uiStyles";
 import ActionPill from "./ActionPill";
 import Avatar from "./Avatar";
 import {
@@ -20,12 +18,21 @@ export default function Sidebar({ onSelectContact }) {
     holdTime: 1000,
     gapTime: 250,
   });
-  const age = useAge(profile.birthDateISO);
 
   return (
     <aside className={SIDEBAR_ASIDE}>
       <div className="space-y-4">
-        {/* Avatar */}
+        {/* Terminal title bar: the one memorable element */}
+        <div
+          className="flex items-center gap-1.5 border-b border-white/10 pb-3 font-mono text-xs text-slate-400"
+          aria-hidden
+        >
+          <span className="h-2.5 w-2.5 rounded-full bg-red-400/80" />
+          <span className="h-2.5 w-2.5 rounded-full bg-amber-300/80" />
+          <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
+          <span className="ml-2">joe@portfolio:~$</span>
+        </div>
+
         <div className="aspect-square flex items-center justify-center">
           <Avatar
             src={profile.photo}
@@ -41,12 +48,20 @@ export default function Sidebar({ onSelectContact }) {
           <span className="text-sky-400">{profile.name}</span>
         </h2>
 
+        <p className="inline-flex items-center gap-2 rounded-md border border-emerald-400/30 bg-emerald-400/10 px-3 py-1.5 text-xs text-emerald-300">
+          <span className="relative flex h-2 w-2" aria-hidden>
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+          </span>
+          {profile.availability}
+        </p>
+
         <p className={SIDEBAR_SUMMARY}>{profile.summary}</p>
 
-        <p className="text-base md:text-lg">
-          {profile.specialtiesLabel}{" "}
+        <p className="font-mono text-sm md:text-base">
+          <span className="text-slate-400">{profile.specialtiesLabel}</span>{" "}
           <span
-            className={`font-semibold transition-colors duration-300 drop-shadow-[0_0_4px_rgba(255,255,255,0.35)] ${
+            className={`font-bold transition-colors duration-300 ${
               TECH_COLORS[typed] || "text-sky-400"
             }`}
           >
@@ -60,18 +75,17 @@ export default function Sidebar({ onSelectContact }) {
           />
         </p>
 
-        {/* contact & socials */}
         <div className={SIDEBAR_ACTIONS}>
-          <ActionPill as="button" onClick={onSelectContact} Icon={Mail}>
+          <button type="button" onClick={onSelectContact} className={BTN_PRIMARY}>
+            <Mail size={16} className="mr-2" />
             {profile.ctas.contact}
-          </ActionPill>
-
+          </button>
           <ActionPill href={profile.links.github} Icon={Github}>
             {profile.ctas.github}
           </ActionPill>
         </div>
 
-        <p className="text-sm opacity-75">{profile.location}</p>
+        <p className="font-mono text-xs text-slate-400">{profile.location}</p>
       </div>
     </aside>
   );

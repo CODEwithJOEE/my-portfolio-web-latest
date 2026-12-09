@@ -64,10 +64,6 @@ export default function useTypewriter(
     loop,
   ]);
 
-  // when index changes (new word), reset phase to type
-  useEffect(() => {
-    setPhase("type");
-  }, [index]);
 
   return text;
 }
