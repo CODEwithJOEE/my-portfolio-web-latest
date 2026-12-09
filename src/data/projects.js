@@ -1,6 +1,14 @@
 export const projects = [
   {
     title: "EARLY-WARNING-FOR-DISEASE-OUTBREAK-DETECTION",
+    caseStudy: {
+          "problem": "Health offices usually react after cases rise. This thesis tries to warn earlier.",
+          "did": [
+                "Predicts which illnesses may increase next month, using weather from past months and past case counts.",
+                "Focuses on three priority diseases: cough, fever, and diarrhea.",
+                "Built as a Next.js web app with Supabase for the data and Python for the machine-learning side."
+          ]
+    },
     status: "Live",
     img: "/projects/early-warning-for-disease-outbreak.webp",
     desc: "A thesis project that detects disease outbreaks using machine learning and data analysis. Built with Next.js, Supabase, and Tailwind CSS.",
@@ -19,6 +27,14 @@ export const projects = [
   },
   {
     title: "Our Diary",
+    caseStudy: {
+          "problem": "Couples have photos, places, and plans scattered across different apps and chats.",
+          "did": [
+                "One shared space to save memories, messages, and pictures, and to list places to visit together.",
+                "Private by design: only the two partners can see their data.",
+                "Login and real-time sync built with Next.js and Supabase."
+          ]
+    },
     status: "Live",
     img: "/projects/our-diary.png",
     desc: "Shared journal app for couples with real-time sync and authentication. Built with Next.js and Supabase.",
@@ -28,6 +44,15 @@ export const projects = [
   },
   {
     title: "Quiz Application for Students",
+    caseStudy: {
+          "problem": "Exams on paper take time to write, hand out, and check, while most high school students already have phones.",
+          "did": [
+                "Students take the test on their phones instead of paper.",
+                "Teachers import their test questions, create sections, and add their students.",
+                "Results can be exported, so teachers no longer record scores by hand.",
+                "Admin-created accounts, roles, and multi-language support."
+          ]
+    },
     status: "Live",
     img: "/projects/quiz-app.png",
     desc: "Role-based quiz platform with admin-created accounts and multi-language support. Built with Next.js and Supabase.",
@@ -46,6 +71,15 @@ export const projects = [
   },
   {
     title: "OBI Services Corporate Website",
+    caseStudy: {
+          "problem": "The company website rendered slowly and its pages were heavy, which hurts both visitors and search ranking.",
+          "did": [
+                "Converted the PNG images to WebP so pages weigh less and load faster.",
+                "Redesigned the look of the site around OBI Services' own color palette.",
+                "Set up indexing for pages and posts so they can be found in search.",
+                "Maintain the site day to day so it stays online and does not go down."
+          ]
+    },
     status: "Ongoing",
     img: "/projects/OBI-Homepage.png",
     desc: "Corporate site work including SEO optimization, UI improvements, content updates, and performance enhancements.",

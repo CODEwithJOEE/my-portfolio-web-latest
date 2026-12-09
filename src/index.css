@@ -1,2 +1,69 @@
-/* Tailwind v4 style */
+/* Tailwind v4 */
 @import "tailwindcss";
+
+/* Re-theme: slate -> ink, sky -> signal amber. Existing classes pick this up. */
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-slate-950: #07090d;
+  --color-slate-900: #0d1016;
+  --color-slate-800: #161a23;
+  --color-slate-700: #232836;
+  --color-slate-600: #343b4d;
+  --color-slate-500: #5b647a;
+  --color-slate-400: #8b93a7;
+  --color-slate-300: #b4bbcb;
+  --color-slate-200: #d3d8e3;
+  --color-slate-100: #e8ebf2;
+  --color-sky-300: #ffd08a;
+  --color-sky-400: #ffb547;
+  --color-sky-500: #b45309;
+  --color-sky-600: #a24a05;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: var(--font-sans);
+  background: #07090d;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-mono);
+  letter-spacing: -0.02em;
+}
+
+.bg-grid {
+  background-image:
+    radial-gradient(
+      60rem 30rem at 0% -10%,
+      rgba(255, 181, 71, 0.08),
+      transparent 60%
+    ),
+    radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size:
+    auto,
+    24px 24px;
+}
+
+::selection {
+  background: #ffb547;
+  color: #07090d;
+}
+:focus-visible {
+  outline: 2px solid #ffb547;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

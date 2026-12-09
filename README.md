@@ -1,46 +1,19 @@
-# Joe's Portfolio
+# Joemarie Ronday: Portfolio
 
-My personal portfolio website, showcasing my projects, skills, and experience.
+Dark, terminal-inspired portfolio for freelance work and full-time roles.
+Live: https://portfolio-of-joe.vercel.app/
 
-🔗 **Live site:** https://portfolio-of-joe.vercel.app/
+**Stack:** React 19, Vite, Tailwind CSS v4, Framer Motion, Lucide / React Icons. Deployed on Vercel.
 
-![Portfolio screenshot](./public/screenshot.png)
-
-## Features
-
-- [Responsive layout for mobile, tablet, and desktop]
-- [Projects section]
-- [Contact section]
-
-## Tech Stack
-
-- [React](https://react.dev/)
-- [Vite](https://vite.dev/)
-- [Add: CSS framework / animation library / icons]
-- Deployed on [Vercel](https://vercel.com/)
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js 18+ and npm
-
-### Installation
+## Run locally
 
 ```bash
-git clone https://github.com/CODEwithJOEE/my-portfolio-web-latest.git
-cd my-portfolio-web-latest
 npm install
-npm run dev
+npm run dev      # http://localhost:5173
+npm run build && npm run preview
 ```
 
-The app runs at http://localhost:5173.
+## Edit your content
 
-### Build for production
-
-```bash
-npm run build
-npm run preview
-```
-
-## Project Structure
+All content lives in `src/data/` (profile, projects, skills, experience, certificates).
+Theme colors and fonts are in `src/index.css` (`@theme`); shared component styles are in `src/styles/uiStyles.js`.

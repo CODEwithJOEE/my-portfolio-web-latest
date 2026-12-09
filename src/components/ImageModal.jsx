@@ -40,7 +40,7 @@ export default function ImageModal({
           aria-label={title}
         >
           <motion.div
-            className={`${CERT_MODAL_BODY} max-w-3xl w-full mx-4 rounded-2xl p-6 relative`}
+            className={`${CERT_MODAL_BODY} max-w-3xl w-full mx-4 rounded-lg p-6 relative`}
             onClick={(e) => e.stopPropagation()}
             {...MODAL_BODY_MOTION}
             transition={MODAL_TRANSITION}
@@ -49,7 +49,7 @@ export default function ImageModal({
               <img
                 src={img}
                 alt={title}
-                className="rounded-xl object-contain max-h-[360px]"
+                className="rounded-md object-contain max-h-[360px]"
                 decoding="async"
               />
             </div>
@@ -69,7 +69,7 @@ export default function ImageModal({
             <div className="flex justify-center">
               <button
                 onClick={onClose}
-                className="mt-2 px-6 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white"
+                className="mt-2 px-6 py-2 rounded-md bg-sky-600 hover:bg-sky-500 text-white"
               >
                 Close
               </button>

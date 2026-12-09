@@ -23,15 +23,11 @@ export default function Header({
   active,
   onSelect,
 }) {
-  const [open, setOpen] = useState(false);
+  const [openState, setOpen] = useState(false);
   const mdUp = useMediaQuery("(min-width: 768px)");
+  const open = openState && !mdUp; // auto-closes on desktop widths
   const panelRef = useRef(null);
   const navId = useId();
-
-  // Close menu when switching from mobile to desktop view
-  useEffect(() => {
-    if (mdUp && open) setOpen(false);
-  }, [mdUp, open]);
 
   // Close mobile menu when pressing Escape key
   useEffect(() => {
@@ -247,7 +243,7 @@ const MobileNav = Object.assign(
             href={resumeUrl}
             download
             tabIndex={open ? 0 : -1}
-            className="flex items-center justify-center gap-2 mx-3 mb-3 mt-1 px-4 py-2.5 rounded-xl bg-sky-300 text-black font-medium hover:bg-sky-400 transition"
+            className="flex items-center justify-center gap-2 mx-3 mb-3 mt-1 px-4 py-2.5 rounded-md bg-sky-300 text-black font-medium hover:bg-sky-400 transition"
           >
             <Download size={16} />
             Download Resume

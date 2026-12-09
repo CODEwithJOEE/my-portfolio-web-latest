@@ -9,6 +9,7 @@ export const profile = {
   specialtiesLabel: "Specializing in",
   techRotation: ["HTML", "CSS", "JavaScript", "Kotlin", "PHP", "React"],
   birthDateISO: "2001-10-27", // 👈 keep — used by useAge hook internally
+  availability: "Open to freelance projects & full-time roles",
   location: "Zamboanga del Norte, PH", // 👈 replaced address
   photo: "/images/logo-profile.webp",
   links: {
@@ -18,7 +19,7 @@ export const profile = {
     facebook: "https://www.facebook.com/joemarie.amante.ronday/",
   },
   ctas: {
-    contact: "Contact",
+    contact: "Hire me",
     github: "GitHub",
     linkedin: "LinkedIn",
     facebook: "Facebook",
