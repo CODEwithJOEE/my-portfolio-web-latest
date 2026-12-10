@@ -16,6 +16,7 @@ import {
   BTN_SECONDARY, // 👈 changed from BTN_PRIMARY
 } from "../styles/uiStyles";
 import { profile } from "../data/profile";
+import ThemeToggle from "./ThemeToggle";
 
 export default function Header({
   brand = "Joemarie Ronday", // 👈 updated default
@@ -86,6 +87,8 @@ export default function Header({
 
           <div className="flex items-center gap-3">
             <DesktopNav pages={pages} active={active} onSelect={onSelect} />
+
+            <ThemeToggle />
 
             {/* 👇 Desktop-only Resume button */}
             <a
@@ -243,7 +246,7 @@ const MobileNav = Object.assign(
             href={resumeUrl}
             download
             tabIndex={open ? 0 : -1}
-            className="flex items-center justify-center gap-2 mx-3 mb-3 mt-1 px-4 py-2.5 rounded-md bg-sky-300 text-black font-medium hover:bg-sky-400 transition"
+            className="flex items-center justify-center gap-2 mx-3 mb-3 mt-1 px-4 py-2.5 rounded-md neu-primary font-medium transition"
           >
             <Download size={16} />
             Download Resume

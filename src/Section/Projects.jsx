@@ -21,7 +21,10 @@ export default function Projects() {
   const [filter, setFilter] = useState("All");
   const pageSize = 3;
   const shown = useMemo(
-    () => (filter === "All" ? projects : projects.filter((p) => p.techs.includes(filter))),
+    () =>
+      filter === "All"
+        ? projects
+        : projects.filter((p) => p.techs.includes(filter)),
     [filter],
   );
   const pick = (f) => {
@@ -56,17 +59,19 @@ export default function Projects() {
       </div>
 
       {/* Filter */}
-      <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="Filter projects by tech">
+      <div
+        className="mt-4 flex flex-wrap gap-2"
+        role="group"
+        aria-label="Filter projects by tech"
+      >
         {FILTERS.map((f) => (
           <button
             key={f}
             type="button"
             onClick={() => pick(f)}
             aria-pressed={filter === f}
-            className={`rounded-md border px-3 py-1.5 font-mono text-xs transition ${
-              filter === f
-                ? "border-sky-400 bg-sky-400/10 text-sky-400"
-                : "border-white/10 text-slate-300 hover:bg-white/5"
+            className={`rounded-md px-3 py-1.5 font-mono text-xs ${
+              filter === f ? "neu-chip text-sky-400" : "neu-btn text-slate-300"
             }`}
           >
             {f}
@@ -164,7 +169,7 @@ const ProjectCard = memo(function ProjectCard({
         </div>
 
         {caseStudy && (
-          <details className="group mt-4 rounded-md border border-white/10 bg-slate-950/40 text-sm">
+          <details className="group mt-4 neu-chip rounded-md text-sm">
             <summary className="cursor-pointer select-none list-none px-3 py-2 font-mono text-xs text-sky-400 [&::-webkit-details-marker]:hidden">
               <span className="group-open:hidden">Read case study</span>
               <span className="hidden group-open:inline">Hide case study</span>
