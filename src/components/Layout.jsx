@@ -7,8 +7,8 @@ export default function Layout({ left, right, footer }) {
         {/* Left column — keep the card look for the "profile card" feel */}
         <Card className="p-0">{left}</Card>
 
-        {/* Right column — no card on desktop, card on mobile for edge spacing */}
-        <section className="p-0 md:p-0 rounded-lg md:rounded-none md:border-0 md:bg-transparent border border-white/10 bg-slate-900/70 backdrop-blur-sm">
+        {/* Right column — no card on desktop, card with padding on mobile */}
+        <section className="layout-right neu-card neu-static rounded-lg p-4 sm:p-6 md:rounded-none md:p-0">
           {right}
         </section>
       </main>

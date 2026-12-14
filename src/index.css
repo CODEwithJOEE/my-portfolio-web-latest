@@ -309,3 +309,13 @@ html[data-theme="light"] {
     -3px -3px 8px var(--n-lit),
     4px 4px 10px var(--n-shd);
 }
+
+/* Main content: a padded card on mobile, plain (no card) from md up */
+@media (min-width: 768px) {
+  .neu-card.layout-right,
+  .neu-card.layout-right:hover {
+    background: transparent;
+    box-shadow: none;
+    transform: none;
+  }
+}
